@@ -2,7 +2,7 @@
   'use strict';
 
   // Formdan gelen mesajların gideceği adres — kendi adresinizle değiştirin.
-  var CONTACT_EMAIL = 'info@sirketadi.com';
+  var CONTACT_EMAIL = 'info@ornek.com';
 
   // Alt bilgideki yıl
   document.getElementById('yil').textContent = new Date().getFullYear();
